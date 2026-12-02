@@ -8,10 +8,9 @@
 
 ### About Me:
 
-- 💬 Ask me about Android,Firebase and Python.
-- 🔭 I’m currently working on Flutter.
-- 🔔 Subscribe: [Code Warriors](https://www.youtube.com/channel/CodeWarriors)
-- :woman_technologist: SDE 1 at Dhiwise || WTM Surat || COO at Code Warriors
+- 💬 Ask me about AI Agents, LLM integration, multi-agent orchestrator.
+- 🔔 Subscribe: [Code Warriors](https://www.youtube.com/@CodeWarriors)
+- :woman_technologist: SDE 2 at Dhiwise || WTM Surat || COO at Code Warriors
 - ⚡ Fun fact: The First Computer Programmer Was a Female Mathematician.
 
 
